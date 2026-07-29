@@ -1,0 +1,113 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    overflow:hidden;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#000;
+}
+
+.background{
+    position:fixed;
+    inset:0;
+
+    background:
+    radial-gradient(circle at top,#ff2e93 0%,transparent 35%),
+    radial-gradient(circle at bottom,#ff66b3 0%,transparent 30%),
+    linear-gradient(135deg,#000,#160015,#000);
+
+    animation:bgMove 8s ease-in-out infinite alternate;
+}
+
+@keyframes bgMove{
+
+    from{
+        transform:scale(1);
+    }
+
+    to{
+        transform:scale(1.15);
+    }
+
+}
+
+.heart-container{
+    position:relative;
+    z-index:5;
+
+    width:100%;
+    text-align:center;
+}
+
+#heart{
+
+    width:330px;
+    height:300px;
+
+    margin:auto;
+
+    position:relative;
+
+    animation:heartbeat 1.5s infinite;
+}
+
+.message{
+
+    margin-top:30px;
+
+    color:white;
+
+    padding:0 25px;
+
+}
+
+.message h2{
+
+    color:#ff4da6;
+
+    font-size:34px;
+
+    margin-bottom:15px;
+
+}
+
+.message p{
+
+    font-size:18px;
+
+    line-height:1.7;
+
+}
+
+@keyframes heartbeat{
+
+0%{
+transform:scale(1);
+}
+
+25%{
+transform:scale(1.06);
+}
+
+50%{
+transform:scale(1);
+}
+
+75%{
+transform:scale(1.08);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
